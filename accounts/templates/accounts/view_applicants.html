@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Applicants</title>
+</head>
+<body>
+
+<h2>Job Applicants</h2>
+
+{% for application in applications %}
+
+    <hr>
+
+    <h3>{{ application.job.title }}</h3>
+
+    <p><strong>Candidate:</strong> {{ application.candidate.username }}</p>
+
+    <p><strong>Applied On:</strong> {{ application.applied_on }}</p>
+
+{% empty %}
+
+    <p>No applicants yet.</p>
+
+{% endfor %}
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Applications</title>
+</head>
+<body>
+
+<h2>My Applications</h2>
+
+{% for application in applications %}
+
+    <hr>
+
+    <h3>{{ application.job.title }}</h3>
+
+    <p><strong>Location:</strong> {{ application.job.location }}</p>
+
+    <p><strong>Salary:</strong> {{ application.job.salary }}</p>
+
+    <p><strong>Applied On:</strong> {{ application.applied_on }}</p>
+
+{% empty %}
+
+    <p>You have not applied to any jobs.</p>
+
+{% endfor %}
+
+</body>
+</html>
